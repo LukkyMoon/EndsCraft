@@ -1,0 +1,2 @@
+# EndsCraft
+Servidor semi-anarquia
